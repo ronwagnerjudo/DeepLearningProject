@@ -1,0 +1,7 @@
+# Tooling for the project scripts (presentation_scripter.py, data_pipeline_manager.py).
+PyYAML>=6.0
+python-pptx>=0.6.23
+
+# Paper-code (REPA) dependencies are installed separately from paper_code/REPA.
+# torch is detected if present (data_pipeline_manager env capture) but is NOT
+# required just to run the tooling scripts.

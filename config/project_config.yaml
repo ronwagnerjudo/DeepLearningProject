@@ -1,0 +1,37 @@
+# Single source of truth for the project.
+# Consumed by scripts/presentation_scripter.py (Slide 1) and
+# scripts/data_pipeline_manager.py (report headers). Keep this accurate.
+
+course:
+  name: "Deep Learning"
+  code: "83882"
+
+members:
+  - name: "Liran Marciano"
+    id: "207448606"
+  - name: "Ron Wagner"
+    id: "209399765"
+
+paper:
+  title: "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think"
+  short_name: "REPA"
+  venue: "ICLR 2025 (Oral)"
+  published: "2025"
+  arxiv: "https://arxiv.org/abs/2410.06940"
+
+links:
+  # Code link is mandatory on Slide 1.
+  code: "https://github.com/sihyun-yu/REPA"
+  # YouTube Unlisted link is filled in last, just before submission.
+  # Leave the TODO sentinel until the video is uploaded.
+  youtube: "TODO-UNLISTED-LINK"
+
+deadlines:
+  registration: "2026-06-30"
+  submission: "2026-08-31"
+
+# Fallback paper if REPA proves intractable on CPU/Apple Silicon (see plan).
+fallback_paper:
+  title: "Flow Matching Guide and Code"
+  venue: "Lipman et al., 2024 (Meta)"
+  code: "https://github.com/facebookresearch/flow_matching"

@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-06-12T10:49:21+00:00",
+  "paper_metrics": {
+    "FID": 1.42
+  },
+  "our_metrics": {
+    "FID": 8.7
+  },
+  "deltas": {
+    "FID": 7.28
+  },
+  "notes": "approx FID on 1k samples, MPS"
+}

@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-06-12T10:49:21+00:00",
+  "python_version": "3.13.5",
+  "platform": "macOS-26.3-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "torch_version": null,
+  "device": "cpu",
+  "mps_available": false,
+  "cuda_available": false,
+  "pip_freeze_sha256": "1dd35c52db5f6deb1e64b2041db570f1926d66399dd8ad04fa05d1eef6574d37",
+  "paper_repo_commit": null
+}

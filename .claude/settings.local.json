@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jupyter kernelspec:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/python3 -c \":*)",
+      "Bash(pandoc --version)",
+      "Bash(pdflatex --version)",
+      "Bash(pip3 show:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/python3 -c \"import reportlab; print\\(''''reportlab ok''''\\)\")",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/python3 -c \"import weasyprint; print\\(''''weasyprint ok''''\\)\")",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/python3 -c \"import matplotlib; print\\(''''matplotlib ok''''\\)\")",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/python3 make_report.py)",
+      "Bash(zip 209399765_207448606.zip report.pdf assignment1.py)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/python3 -c \"import matplotlib; print\\(matplotlib.__version__\\); import matplotlib.mathtext; print\\(''mathtext ok''\\)\")"
+    ]
+  }
+}
