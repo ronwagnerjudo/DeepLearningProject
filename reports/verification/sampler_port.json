@@ -1,0 +1,93 @@
+{
+  "timestamp": "2026-08-14T09:18:10+00:00",
+  "torch_version": "2.13.0",
+  "equivalence": [
+    {
+      "mode": "ode",
+      "cfg_scale": 1.0,
+      "num_steps": 8,
+      "heun": false,
+      "max_abs_diff": 0.0,
+      "exact": true
+    },
+    {
+      "mode": "ode",
+      "cfg_scale": 1.0,
+      "num_steps": 8,
+      "heun": true,
+      "max_abs_diff": 0.0,
+      "exact": true
+    },
+    {
+      "mode": "ode",
+      "cfg_scale": 1.8,
+      "num_steps": 8,
+      "heun": false,
+      "max_abs_diff": 0.0,
+      "exact": true
+    },
+    {
+      "mode": "ode",
+      "cfg_scale": 1.8,
+      "num_steps": 8,
+      "heun": true,
+      "max_abs_diff": 0.0,
+      "exact": true
+    },
+    {
+      "mode": "sde",
+      "cfg_scale": 1.0,
+      "num_steps": 8,
+      "heun": false,
+      "max_abs_diff": 0.0,
+      "exact": true
+    },
+    {
+      "mode": "sde",
+      "cfg_scale": 1.8,
+      "num_steps": 8,
+      "heun": false,
+      "max_abs_diff": 0.0,
+      "exact": true
+    }
+  ],
+  "fp32_deviation": [
+    {
+      "mode": "ode",
+      "cfg_scale": 1.0,
+      "num_steps": 8,
+      "max_abs_diff": 6.817281246185303e-07,
+      "mean_abs_diff": 1.0878147804760374e-07,
+      "mean_abs_value": 1.1561216999602948,
+      "relative_error": 9.409171893524676e-08
+    },
+    {
+      "mode": "ode",
+      "cfg_scale": 1.0,
+      "num_steps": 50,
+      "max_abs_diff": 9.512901297803467e-07,
+      "mean_abs_diff": 1.5027329937918095e-07,
+      "mean_abs_value": 1.1610008488112,
+      "relative_error": 1.2943427176048357e-07
+    },
+    {
+      "mode": "ode",
+      "cfg_scale": 1.8,
+      "num_steps": 8,
+      "max_abs_diff": 1.0311603548807113e-06,
+      "mean_abs_diff": 1.9390922717237594e-07,
+      "mean_abs_value": 1.1481552508987534,
+      "relative_error": 1.6888763694682195e-07
+    },
+    {
+      "mode": "ode",
+      "cfg_scale": 1.8,
+      "num_steps": 50,
+      "max_abs_diff": 1.4473795886260632e-06,
+      "mean_abs_diff": 1.6543129456961394e-07,
+      "mean_abs_value": 1.1528214082627963,
+      "relative_error": 1.4350123391523827e-07
+    }
+  ],
+  "passed": true
+}

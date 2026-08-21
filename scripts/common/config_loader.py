@@ -33,7 +33,8 @@ class ProjectConfig:
     paper_venue: str
     paper_published: str
     paper_arxiv: str
-    code_link: str
+    code_link: str          # OUR repository — the mandatory Slide-1 code link
+    paper_code_link: str    # the paper's upstream implementation, shown separately
     youtube_link: str
     registration_deadline: str
     submission_deadline: str
@@ -98,6 +99,7 @@ def load_config(path: str | Path | None = None) -> ProjectConfig:
         paper_published=str(paper.get("published", "")),
         paper_arxiv=paper.get("arxiv", ""),
         code_link=links.get("code", ""),
+        paper_code_link=links.get("paper_code", ""),
         youtube_link=links.get("youtube", ""),
         registration_deadline=deadlines.get("registration", ""),
         submission_deadline=deadlines.get("submission", ""),

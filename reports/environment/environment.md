@@ -1,16 +1,16 @@
 # Environment Report
 
-_Generated: 2026-06-12T10:49:21+00:00_
+_Generated: 2026-08-14T09:19:15+00:00_
 
 ## Summary
 
 | Field | Value |
 | --- | --- |
-| Device | cpu |
-| MPS available | False |
+| Device | mps |
+| MPS available | True |
 | CUDA available | False |
-| Torch | None |
+| Torch | 2.13.0 |
 | Python | 3.13.5 |
 | Platform | macOS-26.3-arm64-arm-64bit-Mach-O |
 | Machine | arm64 |
-| Paper repo commit | None |
+| Paper repo commit | 67f714503e3892f993844aab088ffc5791c92613 |

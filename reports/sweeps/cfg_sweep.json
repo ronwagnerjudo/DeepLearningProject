@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-08-20T20:34:17+00:00",
+  "sweep": "cfg",
+  "model": "SiT-XL/2",
+  "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/paper_code/REPA/pretrained_models/last.pt",
+  "device": "mps",
+  "dtype": "fp16",
+  "mode": "ode",
+  "seed": 0,
+  "class_ids": "imagenette",
+  "points": [
+    {
+      "sweep": "cfg",
+      "value": 1.0,
+      "num_steps": 20,
+      "cfg_scale": 1.0,
+      "num_samples": 200,
+      "fid": 105.0666,
+      "inception_score_mean": 7.9464,
+      "inception_score_std": 0.6389,
+      "seconds_total": 60463.2,
+      "seconds_per_image": 302.316,
+      "samples_path": "experiments/runs/cfg_sweep/steps20_cfg1.0"
+    },
+    {
+      "sweep": "cfg",
+      "value": 1.35,
+      "num_steps": 20,
+      "cfg_scale": 1.35,
+      "num_samples": 200,
+      "fid": 77.2985,
+      "inception_score_mean": 7.7228,
+      "inception_score_std": 1.0337,
+      "note": "measured with fused_attn=True (see provenance)"
+    },
+    {
+      "sweep": "cfg",
+      "value": 1.8,
+      "num_steps": 20,
+      "cfg_scale": 1.8,
+      "num_samples": 200,
+      "fid": 69.1772,
+      "inception_score_mean": 7.7912,
+      "inception_score_std": 0.8995,
+      "seconds_total": 2313.8,
+      "seconds_per_image": 11.569,
+      "samples_path": "experiments/runs/cfg_sweep_rest/steps20_cfg1.8"
+    },
+    {
+      "sweep": "cfg",
+      "value": 2.5,
+      "num_steps": 20,
+      "cfg_scale": 2.5,
+      "num_samples": 200,
+      "fid": 70.3902,
+      "inception_score_mean": 7.5742,
+      "inception_score_std": 0.7994,
+      "seconds_total": 2902.0,
+      "seconds_per_image": 14.51,
+      "samples_path": "experiments/runs/cfg_sweep_rest/steps20_cfg2.5"
+    },
+    {
+      "sweep": "cfg",
+      "value": 4.0,
+      "num_steps": 20,
+      "cfg_scale": 4.0,
+      "num_samples": 200,
+      "fid": 76.7792,
+      "inception_score_mean": 7.4053,
+      "inception_score_std": 0.83,
+      "seconds_total": 2388.4,
+      "seconds_per_image": 11.942,
+      "samples_path": "experiments/runs/cfg_sweep_rest/steps20_cfg4.0"
+    }
+  ],
+  "status": "COMPLETE",
+  "real_data_floor": 72.11,
+  "measured_values": [
+    1.0,
+    1.35,
+    1.8,
+    2.5,
+    4.0
+  ],
+  "planned_values": [
+    1.0,
+    1.35,
+    1.8,
+    2.5,
+    4.0
+  ],
+  "missing_values": [],
+  "provenance_note": "cfg=1.0 was measured twice, with fused attention on and off, giving 105.085 and 105.070 - a difference of 0.015 FID. The two attention paths are therefore numerically equivalent for this purpose and the cfg=1.35 point is comparable.",
+  "note": "All five guidance values measured. cfg=1.0 and 1.35 were sampled during an earlier session; cfg=1.0 was re-measured under both attention paths and agreed to 0.015 FID, so the points are comparable."
+}

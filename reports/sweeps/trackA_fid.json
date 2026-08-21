@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-08-16T02:20:07+00:00",
+  "points": [
+    {
+      "run": "repa-on",
+      "step": 2000,
+      "fid": 419.1584,
+      "inception_score_mean": 1.4233,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-on/checkpoint-002000.pt",
+      "seconds_per_image": 12.112
+    },
+    {
+      "run": "repa-on",
+      "step": 4000,
+      "fid": 315.476,
+      "inception_score_mean": 2.8176,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-on/checkpoint-004000.pt",
+      "seconds_per_image": 2.292
+    },
+    {
+      "run": "repa-on",
+      "step": 6000,
+      "fid": 308.2061,
+      "inception_score_mean": 3.6999,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-on/checkpoint-006000.pt",
+      "seconds_per_image": 2.76
+    },
+    {
+      "run": "repa-on",
+      "step": 8000,
+      "fid": 302.8157,
+      "inception_score_mean": 4.0748,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-on/checkpoint-008000.pt",
+      "seconds_per_image": 3.196
+    },
+    {
+      "run": "repa-off",
+      "step": 2000,
+      "fid": 437.6786,
+      "inception_score_mean": 1.719,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-off/checkpoint-002000.pt",
+      "seconds_per_image": 3.535
+    },
+    {
+      "run": "repa-off",
+      "step": 4000,
+      "fid": 332.1613,
+      "inception_score_mean": 2.9188,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-off/checkpoint-004000.pt",
+      "seconds_per_image": 3.503
+    },
+    {
+      "run": "repa-off",
+      "step": 6000,
+      "fid": 315.4413,
+      "inception_score_mean": 3.6419,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-off/checkpoint-006000.pt",
+      "seconds_per_image": 3.358
+    },
+    {
+      "run": "repa-off",
+      "step": 8000,
+      "fid": 311.3712,
+      "inception_score_mean": 4.1416,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/train-repa-off/checkpoint-008000.pt",
+      "seconds_per_image": 3.327
+    }
+  ]
+}

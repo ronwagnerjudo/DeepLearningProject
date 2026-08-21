@@ -1,0 +1,24 @@
+# Paper-code (REPA) dependencies — the torch stack.
+# Kept separate from requirements.txt, which stays tooling-only (PyYAML + python-pptx)
+# so the deck/report scripts remain installable without a 2 GB torch download.
+#
+#   pip install -r requirements-paper.txt
+#
+# Differences from paper_code/REPA/requirements.txt, deliberately:
+#   * wandb        — dropped; run logging goes through scripts/data_pipeline_manager.py
+#   * CLIP/ftfy/regex — dropped; we align against DINOv2 only, and the
+#                    `git+https://github.com/openai/CLIP.git` pin is fragile on Python 3.13
+#   * torchmetrics — added; the paper evaluates FID with the ADM TensorFlow suite, which we
+#                    cannot run. torchmetrics gives a pure-PyTorch FID/IS instead.
+
+torch>=2.6
+torchvision
+diffusers
+timm
+accelerate
+safetensors
+huggingface_hub
+torchmetrics[image]
+scipy
+tqdm
+matplotlib

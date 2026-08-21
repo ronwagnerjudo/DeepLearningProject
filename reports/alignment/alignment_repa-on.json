@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-08-16T02:23:20+00:00",
+  "label": "repa-on",
+  "model": "SiT-S/2",
+  "ckpt": "experiments/runs/train-repa-on/checkpoint-008000.pt",
+  "encoder_depth": 8,
+  "num_images": 256,
+  "timesteps": [
+    0.5
+  ],
+  "knn_k": 10,
+  "device": "mps",
+  "per_layer": [
+    {
+      "t": 0.5,
+      "layer": 1,
+      "cka": 0.26415435948632726,
+      "mutual_knn": 0.14804688096046448
+    },
+    {
+      "t": 0.5,
+      "layer": 2,
+      "cka": 0.3819477145580409,
+      "mutual_knn": 0.22382813692092896
+    },
+    {
+      "t": 0.5,
+      "layer": 3,
+      "cka": 0.4487475809493339,
+      "mutual_knn": 0.2750000059604645
+    },
+    {
+      "t": 0.5,
+      "layer": 4,
+      "cka": 0.4746012919652218,
+      "mutual_knn": 0.32890623807907104
+    },
+    {
+      "t": 0.5,
+      "layer": 5,
+      "cka": 0.44297342637508313,
+      "mutual_knn": 0.3324218690395355
+    },
+    {
+      "t": 0.5,
+      "layer": 6,
+      "cka": 0.4951935934484781,
+      "mutual_knn": 0.3285156488418579
+    },
+    {
+      "t": 0.5,
+      "layer": 7,
+      "cka": 0.5462467611300083,
+      "mutual_knn": 0.31914061307907104
+    },
+    {
+      "t": 0.5,
+      "layer": 8,
+      "cka": 0.6733883995129946,
+      "mutual_knn": 0.4683593511581421
+    },
+    {
+      "t": 0.5,
+      "layer": 9,
+      "cka": 0.5298940810941151,
+      "mutual_knn": 0.318359375
+    },
+    {
+      "t": 0.5,
+      "layer": 10,
+      "cka": 0.45662859151648466,
+      "mutual_knn": 0.2421875
+    },
+    {
+      "t": 0.5,
+      "layer": 11,
+      "cka": 0.3985638891547649,
+      "mutual_knn": 0.17460937798023224
+    },
+    {
+      "t": 0.5,
+      "layer": 12,
+      "cka": 0.39580606116412453,
+      "mutual_knn": 0.06015624850988388
+    }
+  ],
+  "projected": [
+    {
+      "t": 0.5,
+      "cka": 0.8551410790068078,
+      "mutual_knn": 0.5703125
+    }
+  ],
+  "sanity": {
+    "cka_identical": 1.0,
+    "cka_independent": -0.0017205637310435246,
+    "cka_noisy_copy": 0.9903041264491527,
+    "mutual_knn_identical": 1.0,
+    "mutual_knn_independent": 0.02187500149011612,
+    "mutual_knn_noisy_copy": 0.8617187738418579,
+    "checks": {
+      "cka: identical == 1": true,
+      "cka: independent near floor": true,
+      "cka: noisy copy >> independent": true,
+      "knn: identical == 1": true,
+      "knn: independent near chance": true,
+      "knn: noisy copy >> independent": true
+    },
+    "all_passed": true
+  },
+  "peak_layers": {
+    "cka": 8,
+    "mutual_knn": 8
+  },
+  "chance_floor": {
+    "cka": -0.014242678812584134,
+    "mutual_knn": 0.03828125447034836
+  }
+}

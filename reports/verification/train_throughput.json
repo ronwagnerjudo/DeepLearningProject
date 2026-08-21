@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-08-14T16:35:25+00:00",
+  "device": "mps",
+  "max_train_steps_assumed": 8000,
+  "results": [
+    {
+      "model": "SiT-B/2",
+      "batch_size": 16,
+      "seconds_per_step": 2.487,
+      "hours_for_max_steps": 5.53,
+      "params_m": 137.8
+    },
+    {
+      "model": "SiT-B/2",
+      "batch_size": 32,
+      "seconds_per_step": 69.547,
+      "hours_for_max_steps": 154.55,
+      "params_m": 137.8
+    },
+    {
+      "model": "SiT-S/2",
+      "batch_size": 16,
+      "seconds_per_step": 0.917,
+      "hours_for_max_steps": 2.04,
+      "params_m": 39.5
+    },
+    {
+      "model": "SiT-S/2",
+      "batch_size": 32,
+      "seconds_per_step": 1.756,
+      "hours_for_max_steps": 3.9,
+      "params_m": 39.5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-08-15T11:12:15+00:00",
+  "device": "cpu",
+  "floors": [
+    {
+      "n_samples": 100,
+      "n_reference": 3825,
+      "class_balanced": true,
+      "fid_floor": 92.8985366821289
+    },
+    {
+      "n_samples": 100,
+      "n_reference": 3825,
+      "class_balanced": false,
+      "fid_floor": 96.24246215820312
+    },
+    {
+      "n_samples": 200,
+      "n_reference": 3725,
+      "class_balanced": true,
+      "fid_floor": 72.11100769042969
+    },
+    {
+      "n_samples": 200,
+      "n_reference": 3725,
+      "class_balanced": false,
+      "fid_floor": 73.71562194824219
+    }
+  ]
+}

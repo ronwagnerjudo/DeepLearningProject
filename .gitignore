@@ -11,9 +11,6 @@ venv/
 # Experiment outputs and large artifacts (keep the folders via .gitkeep)
 experiments/runs/*
 !experiments/runs/.gitkeep
-presentation/assets/*
-!presentation/assets/.gitkeep
-presentation/slides.pptx
 
 # Cloned upstream paper code (vendor or use a git submodule instead of committing)
 paper_code/REPA/
@@ -24,3 +21,10 @@ paper_code/REPA/
 *.ckpt
 *.safetensors
 data/
+
+# Editor temp/lock files
+~$*
+.vscode/
+
+# Generated deliverables (kept local, not published)
+presentation/

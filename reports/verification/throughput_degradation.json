@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-08-19T16:03:45+00:00",
+  "day1_timestamp": "2026-08-19T14:01:04+00:00",
+  "config": "SiT-XL/2, batch 4, fp16, 20 steps",
+  "measurements": [
+    {
+      "config": "fused_attn=False, fp16",
+      "day1_seconds_per_forward": 3.4563,
+      "day5_seconds_per_forward": 3.456,
+      "slowdown_factor": 1.0
+    },
+    {
+      "config": "fused_attn=True,  fp16",
+      "day1_seconds_per_forward": 151.7088,
+      "day5_seconds_per_forward": 151.709,
+      "slowdown_factor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-08-16T23:11:30+00:00",
+  "points": [
+    {
+      "run": "baseline",
+      "step": 0,
+      "fid": 69.2029,
+      "inception_score_mean": 7.3625,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/paper_code/REPA/pretrained_models/last.pt",
+      "seconds_per_image": 101.315
+    },
+    {
+      "run": "finetuned",
+      "step": 200,
+      "fid": 69.3663,
+      "inception_score_mean": 7.689,
+      "num_samples": 200,
+      "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/experiments/runs/finetune-xl/ema_finetuned.pt",
+      "seconds_per_image": 91.971
+    }
+  ]
+}

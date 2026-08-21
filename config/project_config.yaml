@@ -20,8 +20,12 @@ paper:
   arxiv: "https://arxiv.org/abs/2410.06940"
 
 links:
-  # Code link is mandatory on Slide 1.
-  code: "https://github.com/sihyun-yu/REPA"
+  # OUR project code. This is the mandatory Slide-1 "code link" — the brief asks for the
+  # group's own repository, not the paper's.
+  code: "https://github.com/ronwagnerjudo/DeepLearningProject"
+  # The paper's upstream implementation that we reproduce. Shown on Slide 1 as a second,
+  # clearly-labelled line so the two are never confused.
+  paper_code: "https://github.com/sihyun-yu/REPA"
   # YouTube Unlisted link is filled in last, just before submission.
   # Leave the TODO sentinel until the video is uploaded.
   youtube: "TODO-UNLISTED-LINK"

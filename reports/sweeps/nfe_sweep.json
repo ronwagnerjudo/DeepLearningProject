@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-08-15T10:35:12+00:00",
+  "sweep": "nfe",
+  "model": "SiT-XL/2",
+  "ckpt": "/Users/ronwagner/Documents/University/DeepLearning/DeepLearningProject/paper_code/REPA/pretrained_models/last.pt",
+  "device": "mps",
+  "dtype": "fp16",
+  "mode": "ode",
+  "seed": 0,
+  "class_ids": "imagenette",
+  "points": [
+    {
+      "sweep": "nfe",
+      "value": 10.0,
+      "num_steps": 10,
+      "cfg_scale": 1.8,
+      "num_samples": 100,
+      "fid": 91.801,
+      "inception_score_mean": 6.4249,
+      "inception_score_std": 0.7109,
+      "seconds_total": 368.2,
+      "seconds_per_image": 3.682,
+      "samples_path": "experiments/runs/nfe_sweep/steps10_cfg1.8"
+    },
+    {
+      "sweep": "nfe",
+      "value": 20.0,
+      "num_steps": 20,
+      "cfg_scale": 1.8,
+      "num_samples": 100,
+      "fid": 88.7442,
+      "inception_score_mean": 5.3252,
+      "inception_score_std": 1.0821,
+      "seconds_total": 770.0,
+      "seconds_per_image": 7.7,
+      "samples_path": "experiments/runs/nfe_sweep/steps20_cfg1.8"
+    },
+    {
+      "sweep": "nfe",
+      "value": 50.0,
+      "num_steps": 50,
+      "cfg_scale": 1.8,
+      "num_samples": 100,
+      "fid": 87.7847,
+      "inception_score_mean": 6.2092,
+      "inception_score_std": 0.867,
+      "seconds_total": 2652.6,
+      "seconds_per_image": 26.526,
+      "samples_path": "experiments/runs/nfe_sweep/steps50_cfg1.8"
+    }
+  ],
+  "real_data_floor": 92.9,
+  "num_samples": 100,
+  "floor_note": "All three points sit at or below the class-balanced real-data floor of 92.90 for n=100. FID at this sample count cannot separate these configurations; only the latency axis is informative. Reported as measured."
+}

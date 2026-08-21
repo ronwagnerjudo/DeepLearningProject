@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-08-19T14:01:04+00:00",
+  "device": "mps",
+  "model": "SiT-XL/2",
+  "steps_assumed": 20,
+  "results": [
+    {
+      "batch": 4,
+      "fused_attn": false,
+      "dtype": "fp16",
+      "seconds_per_forward": 3.4563,
+      "seconds_per_image_per_step": 0.86408,
+      "seconds_per_image": 17.282
+    },
+    {
+      "batch": 4,
+      "fused_attn": true,
+      "dtype": "fp16",
+      "seconds_per_forward": 151.7088,
+      "seconds_per_image_per_step": 37.92721,
+      "seconds_per_image": 758.544
+    }
+  ],
+  "best": {
+    "batch": 4,
+    "fused_attn": false,
+    "dtype": "fp16",
+    "seconds_per_forward": 3.4563,
+    "seconds_per_image_per_step": 0.86408,
+    "seconds_per_image": 17.282
+  },
+  "baseline_seconds_per_image": null
+}

@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-08-15T09:13:21+00:00",
+  "device": "cpu",
+  "n_per_side": 100,
+  "real_vs_real": 115.5046157836914,
+  "uniform_noise": 432.9963684082031,
+  "heavy_blur": 426.9130554199219,
+  "ordering_correct": true
+}
